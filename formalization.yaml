@@ -106,7 +106,3 @@ alignment:
       module: "BangByIntegration.Proof"
       status: "proved"
       note: "Intermediate bound for positive widths, prior to the use of coverage."
-
-acknowledgements: >-
-  We thank the developers and contributors of Lean, Mathlib and the Palomar
-  verification tools.
