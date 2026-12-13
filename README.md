@@ -13,7 +13,7 @@ Previously known cases: centrally symmetric bodies (Ball, Invent. Math. 104 (199
 
 ## Limits of this record
 
-The proof is in the manuscript [paper/Bang-conjecture.pdf](paper/Bang-conjecture.pdf) that has not been refereed. Lean checks the proof of the formal statement. Whether that statement matches the conjecture was assessed by AI agents only.
+The proof is in the manuscript ([paper/Bang-conjecture.pdf](paper/Bang-conjecture.pdf) or [hexagon:2612.01526v1](https://hexagonmath.org/2612.01526v1)) that has not been refereed. Lean checks the proof of the formal statement. Whether that statement matches the conjecture was assessed by AI agents only.
 
 ## Reading the theorem
 
